@@ -27,8 +27,8 @@ Day to day: Python (FastAPI, Django), PostgreSQL, Redis, RabbitMQ/Celery, Kubern
 ---
 
 **Education**
-- BSc, Applied Informatics - **MTUCI**, Moscow (Russia's specialized telecom and IT university); external track while working full-time
-- Programming in Computer Systems - Polytechnic College of ETU **"LETI"**, St. Petersburg
+- BSc, Applied Informatics - **MTUCI**, Moscow
+- Diploma of Secondary Vocational Education, Programming in Computer Systems - Polytechnic College of ETU **"LETI"**, St. Petersburg
 
   - Regional **WorldSkills** champion, *IT Software Solutions for Business*
 - Course: Mathematical Foundations of Algorithms and Data Structures - **MIPT**
