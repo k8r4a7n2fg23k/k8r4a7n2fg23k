@@ -1,4 +1,4 @@
-[![Open to work](https://img.shields.io/badge/Open_to_work-Senior_Python_Backend-2ea44f?style=for-the-badge)](https://t.me/aberdev)
+[![Open to work](https://img.shields.io/static/v1?label=Open%20to%20work&message=Senior%20Python%20Backend&labelColor=6e7781&color=0969da&style=for-the-badge)](https://t.me/aberdev)
 
 Remote or relocation · DM on Telegram [@aberdev](https://t.me/aberdev)
 
